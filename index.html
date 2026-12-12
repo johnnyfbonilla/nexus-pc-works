@@ -121,6 +121,18 @@ details{background:var(--panel);border:1px solid var(--line);border-radius:10px;
 .nv-assembly.assembly{height:275vh}.nv-visual .nv-render-stage{background:#131918;box-shadow:0 18px 50px #0005}.nv-render-stage img{aspect-ratio:4/3;object-fit:contain;max-height:60svh}.nv-disclaimer a{color:#abdcca}.actual-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:36px;align-items:center}.actual-grid iframe{width:100%;aspect-ratio:16/9;height:auto;border:1px solid #3b4944;border-radius:8px}.tier-price{color:#7ce7ba;font-size:1.3rem;display:block;margin:3px 0 6px}.hero-film::after{background:linear-gradient(90deg,rgba(5,9,10,.90),rgba(5,9,10,.63) 40%,rgba(5,9,10,.11) 100%),linear-gradient(0deg,#090b0bc4,transparent 35%)}
 @media(max-width:700px){.nv-assembly.assembly{height:255vh}.nv-render-stage img{max-height:32svh}.actual-grid{grid-template-columns:1fr;gap:22px}.hero-film::after{background:linear-gradient(90deg,#090b0be0,#06080975 80%),linear-gradient(0deg,#090b0b,transparent 45%)}}
 @media(prefers-reduced-motion:reduce){.nv-assembly.assembly{height:auto}.nv-render-stage img{max-height:none}}
+</style><style>
+.nv-assembly.assembly{height:310vh}
+.nv-assembly .assembly-inner{grid-template-columns:minmax(250px,.8fr) minmax(0,1.7fr);gap:20px}
+.photographic-stage{aspect-ratio:7/5;min-width:0;display:flex;align-items:center;justify-content:center;max-height:63svh}
+.nv-visual .photographic-stage svg{width:100%;height:100%;display:block;max-height:63svh;filter:none;overflow:hidden}
+.photographic-stage img{width:100%;height:100%;aspect-ratio:auto;max-height:63svh;object-fit:contain}
+.photographic-stage [hidden]{display:none!important}
+.nv-mode-toggle{font:inherit;font-size:.65rem;letter-spacing:.035em;text-transform:uppercase;color:#bce6d5;border:1px solid #527568;background:#1a2926;padding:5px 8px;border-radius:3px;cursor:pointer;white-space:nowrap}
+.nv-mode-toggle:hover,.nv-mode-toggle[aria-pressed="true"]{color:#f4fff9;border-color:#84e2c1;background:#285145}
+.nv-mode-toggle:focus-visible{outline:2px solid #7cffc8;outline-offset:3px}
+@media(max-width:700px){.nv-assembly.assembly{height:270vh}.nv-assembly .assembly-inner{grid-template-columns:1fr;gap:3px}.nv-visual .photographic-stage svg,.photographic-stage,.photographic-stage img{max-height:32svh}.nv-mode-toggle{padding:3px 5px;font-size:.55rem}.nv-disclaimer{font-size:.56rem}.nv-topline{margin-top:4px}.nv-copy .nv-caption{display:none}}
+@media(prefers-reduced-motion:reduce){.nv-assembly.assembly{height:auto}.nv-assembly .assembly-inner{height:auto}.photographic-stage{max-height:none}}
 </style></head>
 <body><div class="boot terminal-boot" id="terminal-boot" aria-label="Nexus startup animation"><div><header class="boot-head"><span><b>NEXUS</b> / SYSTEM CONSOLE</span><span>NX-PW · UI-2026</span></header><div class="boot-log" id="boot-log" aria-hidden="true"></div><span class="boot-cursor" aria-hidden="true"></span></div><div class="boot-footer"><div><small>Initializing Nexus PC Works · <span id="boot-percent">0%</span></small><div class="boot-bar"><span id="boot-meter"></span></div></div><button id="boot-skip" class="boot-skip" type="button">Skip intro</button></div></div><script>(function(){
  const boot=document.getElementById('terminal-boot'),log=document.getElementById('boot-log'),bar=document.getElementById('boot-meter'),status=document.getElementById('boot-percent'),skip=document.getElementById('boot-skip');
@@ -161,9 +173,64 @@ details{background:var(--panel);border:1px solid var(--line);border-radius:10px;
 
 <div class="container hero-inner"><div class="hero-copy"><div class="eyebrow">Custom PC consultation · Assembly · Setup</div><h1>Custom Performance.<em>Without the Building Hassle.</em></h1><p class="lead">A computer built around your needs, goals and budget—without the hours of researching parts, compatibility worries or troubleshooting a first boot.</p><a class="button" href="#services">Explore Our Services</a><a class="button" href="builder.html">Build Your PC</a><a class="button secondary" href="#pricing">View Service Pricing</a></div></div>
 <div class="hero-bottom"><a class="hero-scroll" href="#assembly"><span aria-hidden="true">↓</span> Scroll inside the build</a><div class="film-controls" role="group" aria-label="Opening video controls"><div><small id="film-subtitle">01 / Hardware</small><strong id="film-title">Power from within</strong></div><div class="film-dots"><button type="button" aria-label="Play real hardware footage" aria-pressed="true"></button><button type="button" aria-label="Play complete PC systems footage" aria-pressed="false"></button><button type="button" aria-label="Play gaming scene" aria-pressed="false"></button><button type="button" aria-label="Play gameplay scene" aria-pressed="false"></button><button type="button" aria-label="Play office productivity scene" aria-pressed="false"></button><button type="button" aria-label="Play professional work scene" aria-pressed="false"></button></div><button id="film-toggle" class="film-toggle" type="button" aria-label="Pause opening video">Pause</button></div></div>
-</div><section class="assembly nv-assembly" id="assembly" aria-label="Real Phanteks NV9 build photo sequence"><div class="container assembly-inner">
-<div class="nv-copy"><div class="eyebrow">Engineering showcase / Real NV9 build</div><h2>Built from the<br>inside <span>out.</span></h2><p class="nv-caption">Follow real photographs of a Phanteks NV9 from its empty chassis to a finished, liquid-cooled PC. Scroll down to explore the build, or choose any stage.</p><div class="nv-step-info"><b id="nv-stage-label">01 / 06</b><strong id="nv-stage-name">Empty case</strong></div><p id="assembly-status">A real Phanteks NV9 starts with its panoramic glass and dual-chamber chassis.</p><label class="sr-only" for="nv-progress">Build progress</label><div class="nv-slider-wrap"><input id="nv-progress" type="range" min="0" max="100" value="0" step="1"><span id="nv-pct">0%</span></div><div class="nv-actions" role="group" aria-label="Choose photographed build stage"><button data-stage="0" type="button">Empty</button><button data-stage=".2" type="button">Open</button><button data-stage=".4" type="button">Rear chamber</button><button data-stage=".6" type="button">PSU</button><button data-stage=".8" type="button">Hardware</button><button data-stage="1" type="button">Complete</button></div><a class="button nv-build-link" href="builder.html?tier=2&amp;preset=nv9">Build an NV9 under $3,000</a></div>
-<div class="nv-visual"><div class="nv-topline"><span>Phanteks NV9 · actual photographs</span><span class="indicator">Real build</span></div><div class="nv-render-stage"><img id="nv9-view" src="assets/nv9-photo-0.webp" alt="Empty Phanteks NV9 case with glass in place" width="1100" height="825"></div><p class="nv-disclaimer">Photographs by <a href="https://www.kitguru.net/components/cases/leo-waldock/phanteks-nv9-review-3-radiators-and-12-fans-easy-peasy/" target="_blank" rel="noopener noreferrer">Leo Waldock / KitGuru</a> (original NV9, 2024). The NV9 MKII build video below features the newer case and different hardware. <a href="https://phanteks.com/manuals/NV9%20MKII_Manual_v1.0.pdf#page=17" target="_blank" rel="noopener noreferrer">MKII installation guide</a>.</p></div></div></section>
+</div><section class="assembly nv-assembly" id="assembly" aria-label="Interactive photographic Phanteks NV9 assembly"><div class="container assembly-inner">
+<div class="nv-copy"><div class="eyebrow">Engineering showcase / Real NV9 build</div><h2>Built from the<br>inside <span>out.</span></h2><p class="nv-caption">Scroll down and real photographic components come together; scroll back up to take the PC apart. Drag the progress slider or select any stage.</p><div class="nv-step-info"><b id="nv-stage-label">01 / 06</b><strong id="nv-stage-name">Exploded view</strong></div><p id="assembly-status">The real chassis, motherboard, graphics card, cooling loop, fans and rear PSU are separated for inspection.</p><label class="sr-only" for="nv-progress">Build progress</label><div class="nv-slider-wrap"><input id="nv-progress" type="range" min="0" max="100" value="0" step="1"><span id="nv-pct">0%</span></div><div class="nv-actions" role="group" aria-label="Choose photographed build stage"><button data-stage="0" type="button">Exploded</button><button data-stage=".2" type="button">Chassis</button><button data-stage=".4" type="button">Rear PSU</button><button data-stage=".6" type="button">Platform</button><button data-stage=".8" type="button">Cooling</button><button data-stage="1" type="button">Complete</button></div><a class="button nv-build-link" href="builder.html?tier=2&amp;preset=nv9">Build an NV9 under $3,000</a></div>
+<div class="nv-visual"><div class="nv-topline"><span id="nv-mode-label">Phanteks NV9 · photographic assembly</span><button id="nv-original-toggle" class="nv-mode-toggle" type="button" aria-pressed="false">Original photos</button></div><div class="nv-render-stage photographic-stage">
+<svg id="nv-exploded-photo" viewBox="0 0 1400 1000" role="img" aria-label="Photographic cutouts of an actual Phanteks NV9 with its physical parts moving together as you scroll" xmlns="http://www.w3.org/2000/svg">
+<title>Real NV9 photographic assembly</title>
+<defs>
+<image id="nv-src-chassis" href="assets/nv9-photo-1.webp" width="1100" height="825"/>
+<image id="nv-src-hardware" href="assets/nv9-photo-4.webp" width="1100" height="825"/>
+<image id="nv-src-rear" href="assets/nv9-photo-3.webp" width="1100" height="825"/>
+<clipPath id="nv-clip-chassis"><path d="M233 24 L858 42 L839 671 L849 683 L847 755 L589 814 L229 661 L230 638 L232 594 Z"/></clipPath>
+<clipPath id="nv-clip-board"><path d="M391 250 L457 250 L459 243 L739 228 L741 451 L727 466 L620 452 L471 445 L392 425 Z"/></clipPath>
+<clipPath id="nv-clip-gpu"><path d="M350 462 L393 442 L464 447 L645 452 L733 467 L738 493 L735 545 L712 568 L647 560 L637 591 L629 608 L592 611 L576 558 L416 550 L351 537 Z"/></clipPath>
+<clipPath id="nv-clip-floor"><path d="M350 684 Q372 645 403 629 Q424 610 472 612 L791 632 Q861 635 873 661 L862 691 L828 701 L814 720 L399 710 L344 695 Z"/></clipPath>
+<clipPath id="nv-clip-backfans"><path d="M288 74 L370 72 L377 394 L367 414 L284 419 L281 83 Z"/></clipPath>
+<clipPath id="nv-clip-liquid"><path d="M779 95 C718 102 687 157 661 207 C628 266 603 299 539 319 L530 340 C601 336 645 294 681 228 C712 167 744 124 790 113 Z M536 348 C623 345 694 396 756 478 L775 509 L760 525 C732 460 631 385 534 376 Z M875 95 L887 108 Q850 135 826 209 L807 211 Q823 152 875 95 Z M795 208 L820 208 L823 235 L847 242 L850 504 L862 521 L860 553 L872 566 L868 603 L761 607 L761 569 L753 550 L756 523 L770 509 L766 244 L787 235 Z"/></clipPath>
+<clipPath id="nv-clip-psu"><path d="M627 46 L849 44 L850 232 L631 236 Z"/></clipPath>
+<mask id="nv-rear-hole" maskUnits="userSpaceOnUse" x="0" y="0" width="1100" height="825"><rect width="1100" height="825" fill="white"/><path d="M627 46 L849 44 L850 232 L631 236 Z" fill="black"/></mask>
+<radialGradient id="nv-light"><stop offset="0" stop-color="#23433e"/><stop offset=".65" stop-color="#101b1d"/><stop offset="1" stop-color="#0c1113"/></radialGradient>
+<pattern id="nv-photo-grid" width="70" height="70" patternUnits="userSpaceOnUse"><path d="M70 0 H0 V70" stroke="#abc8bc" stroke-opacity=".075" fill="none" stroke-width="1.3"/></pattern>
+<filter id="nv-piece-shadow" x="-25%" y="-25%" width="150%" height="160%"><feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#000" flood-opacity=".68"/></filter>
+</defs>
+<rect width="1400" height="1000" fill="url(#nv-light)"/><rect width="1400" height="1000" fill="url(#nv-photo-grid)"/>
+<path d="M32 60 V30 H62 M1338 30 H1368 V60 M32 940 V970 H62 M1338 970 H1368 V940" fill="none" stroke="#81b6a1" stroke-opacity=".65" stroke-width="2"/>
+<g id="nv-main-photo">
+ <ellipse cx="700" cy="805" rx="420" ry="45" fill="#05090a" opacity=".65"/>
+ <g id="nv-world" transform="translate(265 105) scale(.8)">
+  <g filter="url(#nv-piece-shadow)"><use href="#nv-src-chassis" clip-path="url(#nv-clip-chassis)"/></g>
+  <g id="nv-backfans" transform="translate(-160 140)"><use href="#nv-src-hardware" clip-path="url(#nv-clip-backfans)" filter="url(#nv-piece-shadow)"/></g>
+  <g id="nv-floor" transform="translate(-630 160)"><use href="#nv-src-hardware" clip-path="url(#nv-clip-floor)" filter="url(#nv-piece-shadow)"/></g>
+  <g id="nv-board" transform="translate(-650 -95)"><use href="#nv-src-hardware" clip-path="url(#nv-clip-board)" filter="url(#nv-piece-shadow)"/></g>
+  <g id="nv-cool" transform="translate(380 165)"><use href="#nv-src-hardware" clip-path="url(#nv-clip-liquid)" filter="url(#nv-piece-shadow)"/></g>
+  <g id="nv-graphics" transform="translate(-620 55)"><use href="#nv-src-hardware" clip-path="url(#nv-clip-gpu)" filter="url(#nv-piece-shadow)"/></g>
+  <g id="nv-psu-separated" transform="translate(340 -30)"><use href="#nv-src-rear" clip-path="url(#nv-clip-psu)" filter="url(#nv-piece-shadow)"/></g>
+ </g>
+ <g id="nv-exploded-labels" font-family="system-ui,sans-serif" fill="#c8e1d7" font-size="22" letter-spacing="1.5">
+  <text x="64" y="196">COMPUTE PLATFORM</text><path d="M65 210 H340" stroke="#63ddb4" opacity=".65"/>
+  <text x="64" y="486">GRAPHICS CARD</text><path d="M65 500 H340" stroke="#63ddb4" opacity=".65"/>
+  <text x="64" y="697">COOLING FANS</text><path d="M65 709 H340" stroke="#63ddb4" opacity=".65"/>
+  <text x="1004" y="78">REAR PSU</text><path d="M1005 90 H1265" stroke="#63ddb4" opacity=".65"/>
+  <text x="1000" y="285">LIQUID COOLING</text><path d="M1000 297 H1310" stroke="#63ddb4" opacity=".65"/>
+ </g>
+</g>
+<g id="nv-rear-scene" opacity="0">
+ <rect width="1400" height="1000" fill="#0c1517"/>
+ <text x="60" y="65" fill="#8ce3c5" font-family="system-ui,sans-serif" font-size="25" letter-spacing="2">REAR CHAMBER / PSU INSTALLATION</text>
+ <g transform="translate(160 92) scale(.99)">
+  <use href="#nv-src-rear" mask="url(#nv-rear-hole)"/>
+  <g id="nv-rear-psu" transform="translate(215 -100)"><use href="#nv-src-rear" clip-path="url(#nv-clip-psu)" filter="url(#nv-piece-shadow)"/></g>
+  <rect id="nv-psu-highlight" x="620" y="38" width="239" height="206" rx="7" stroke="#77f3c1" stroke-width="3" stroke-dasharray="11 6" fill="none"/>
+ </g>
+ <text x="60" y="955" fill="#b5c8c1" font-family="system-ui,sans-serif" font-size="23">Upper rear — behind the motherboard tray.</text>
+</g>
+<g id="nv-assembled-open" opacity="0"><rect width="1400" height="1000" fill="#0a0d0e"/><image href="assets/nv9-photo-4.webp" x="0" y="0" width="1400" height="1000" preserveAspectRatio="xMidYMid meet"/></g>
+<g id="nv-assembled-complete" opacity="0"><rect width="1400" height="1000" fill="#0a0d0e"/><image href="assets/nv9-photo-5.webp" x="0" y="0" width="1400" height="1000" preserveAspectRatio="xMidYMid meet"/></g>
+<g id="nv-visual-tag" font-family="system-ui,sans-serif"><rect x="46" y="904" width="350" height="48" rx="5" fill="#101d1e" stroke="#48675c"/><text x="62" y="934" font-size="19" fill="#a4c3b9" letter-spacing="1.2">KITGURU / PHOTO CUTOUTS</text></g>
+</svg>
+<img id="nv9-view" src="assets/nv9-photo-0.webp" alt="Empty Phanteks NV9 case with glass in place" width="1100" height="825" hidden>
+</div><p class="nv-disclaimer">Photographs by <a href="https://www.kitguru.net/components/cases/leo-waldock/phanteks-nv9-review-3-radiators-and-12-fans-easy-peasy/" target="_blank" rel="noopener noreferrer">Leo Waldock / KitGuru</a> (original NV9, 2024). Moving parts are photographic cutouts arranged for illustration; final views are untouched photographs. The MKII video below features different hardware. <a href="https://phanteks.com/manuals/NV9%20MKII_Manual_v1.0.pdf#page=17" target="_blank" rel="noopener noreferrer">MKII installation guide</a>.</p></div></div></section>
 <section class="dark actual-build"><div class="container actual-grid"><div><div class="eyebrow">Actual build video / NV9 MKII</div><h2>See the real MKII in action.</h2><p class="sub">A physical NV9 MKII build by Archetype Origins, with a Ryzen 7 9850X3D, GeForce RTX 5080 and custom liquid cooling. This independently produced video shows a different configuration from the premium parts reference below.</p><a class="button secondary" href="https://www.youtube.com/watch?v=D1mdNS6F_Mc" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></div><iframe class="media-video" src="https://www.youtube-nocookie.com/embed/D1mdNS6F_Mc" title="Archetype Origins real Phanteks NV9 MKII PC build" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div></section><section class="exact-gallery"><div class="container"><div class="eyebrow">Flagship component reference</div><h2>Every part, specified.</h2><p class="sub">Premium PCPartPicker component reference. These are the individually specified flagship parts, not the computer in the photographs or a priced $3,000 configuration. Product imagery is shown for reference.</p><div class="exact-grid"><a class="exact-card" href="https://phanteks.com/product/nv9-mkii-black/" target="_blank" rel="noopener noreferrer"><img data-exact-part="Phanteks NV9 MKII — Black" alt="Phanteks NV9 MKII — Black" loading="lazy" width="380" height="280"><div><small>Case</small><strong>Phanteks NV9 MKII — Black</strong><span>Product reference ↗</span></div></a><a class="exact-card" href="https://www.bestbuy.com/product/nvidia-geforce-rtx-5090-32gb-founders-edition/6614151" target="_blank" rel="noopener noreferrer"><img data-exact-part="NVIDIA RTX 5090 Founders Edition 32GB" alt="NVIDIA RTX 5090 Founders Edition 32GB" loading="lazy" width="380" height="280"><div><small>Graphics card</small><strong>NVIDIA RTX 5090 Founders Edition 32GB</strong><span>Product reference ↗</span></div></a><a class="exact-card" href="https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-9-9950x3d2-dual-edition.html" target="_blank" rel="noopener noreferrer"><img data-exact-part="AMD Ryzen 9 9950X3D2 Dual Edition" alt="AMD Ryzen 9 9950X3D2 Dual Edition" loading="lazy" width="380" height="280"><div><small>Processor</small><strong>AMD Ryzen 9 9950X3D2 Dual Edition</strong><span>Product reference ↗</span></div></a><a class="exact-card" href="https://rog.asus.com/us/motherboards/rog-crosshair/rog-crosshair-x870e-glacial/gallery/" target="_blank" rel="noopener noreferrer"><img data-exact-part="ASUS ROG Crosshair X870E Glacial E-ATX" alt="ASUS ROG Crosshair X870E Glacial E-ATX" loading="lazy" width="380" height="280"><div><small>Motherboard</small><strong>ASUS ROG Crosshair X870E Glacial E-ATX</strong><span>Product reference ↗</span></div></a><a class="exact-card" href="https://rog.asus.com/us/cooling/cpu-liquid-coolers/rog-ryuo/rog-ryuo-iv-slc-360-argb/gallery/" target="_blank" rel="noopener noreferrer"><img data-exact-part="ASUS ROG Ryuo IV SLC 360 ARGB" alt="ASUS ROG Ryuo IV SLC 360 ARGB" loading="lazy" width="380" height="280"><div><small>Liquid cooling</small><strong>ASUS ROG Ryuo IV SLC 360 ARGB</strong><span>Product reference ↗</span></div></a><a class="exact-card" href="https://www.gskill.com/product/165/396/1750729247/F5-6000J3644D64GX2-FX5" target="_blank" rel="noopener noreferrer"><img data-exact-part="G.Skill Flare X5 128GB (2×64GB) DDR5-6000 CL36" alt="G.Skill Flare X5 128GB (2×64GB) DDR5-6000 CL36" loading="lazy" width="380" height="280"><div><small>Memory</small><strong>G.Skill Flare X5 128GB (2×64GB) DDR5-6000 CL36</strong><span>Product reference ↗</span></div></a><a class="exact-card" href="https://www.bestbuy.com/product/crucial-t705-4tb-pcie-gen5-nvme-m-2-ssd-with-heatsink-up-to-14100-mb-s-game-ready-1mo-adobe-cc/JX8PSKCX64/sku/12197468" target="_blank" rel="noopener noreferrer"><img data-exact-part="Crucial T705 4TB PCIe 5.0 NVMe (heatsink)" alt="Crucial T705 4TB PCIe 5.0 NVMe (heatsink)" loading="lazy" width="380" height="280"><div><small>Storage</small><strong>Crucial T705 4TB PCIe 5.0 NVMe (heatsink)</strong><span>Product reference ↗</span></div></a><a class="exact-card" href="https://www.newegg.com/asrock-atx-3-1-1200-w-80-plus-platinum-certified-power-supply-black-sl-1200p/p/N82E16817955030" target="_blank" rel="noopener noreferrer"><img data-exact-part="ASRock SL-1200P 1200W 80+ Platinum" alt="ASRock SL-1200P 1200W 80+ Platinum" loading="lazy" width="380" height="280"><div><small>Power supply</small><strong>ASRock SL-1200P 1200W 80+ Platinum</strong><span>Product reference ↗</span></div></a></div><a class="button primary" href="builder.html?tier=2&amp;preset=nv9">Configure an NV9 within your budget</a></div></section><section class="showcase" id="showcase"><div class="container"><div class="eyebrow">Explore our systems</div><h2>Find your next PC.</h2><p class="sub">Estimated hardware-only budgets, excluding service fees, taxes, shipping and OS licensing. Example configurations with illustrative stock photography. Photos do not depict actual Nexus customer orders or exact listed specifications.</p><div class="grid"><article class="card"><img class="build-photo" src="https://images.pexels.com/photos/10684919/pexels-photo-10684919.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Illustrative custom PC interior" loading="lazy"><small class="media-credit">Photo: <a href="https://www.pexels.com/photo/10684919/">Timur Kozmenko / Pexels</a></small><div class="eyebrow">Everyday & school</div><h3>Nexus Essential</h3><strong class="tier-price">$200–$400</strong><p>Ryzen 5 APU · Integrated Radeon · 16–32 GB DDR4 · Refurbished options</p><a class="button preset" data-preset="0" href="builder.html?tier=0">Customize</a></article><article class="card"><img class="build-photo" src="https://images.pexels.com/photos/33022722/pexels-photo-33022722.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Illustrative custom PC interior" loading="lazy"><small class="media-credit">Photo: <a href="https://www.pexels.com/photo/33022722/">Andrey Matveev / Pexels</a></small><div class="eyebrow">Gaming</div><h3>Nexus Strike</h3><strong class="tier-price">$500–$1,000</strong><p>Ryzen 5 / 7 · Up to RTX 5060 · 16–32 GB DDR4</p><a class="button preset" data-preset="1" href="builder.html?tier=1">Customize</a></article><article class="card"><img class="build-photo" src="https://images.pexels.com/photos/34301928/pexels-photo-34301928.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Illustrative custom PC interior" loading="lazy"><small class="media-credit">Photo: <a href="https://www.pexels.com/photo/34301928/">Gibson Chan / Pexels</a></small><div class="eyebrow">Creation & workstations</div><h3>Nexus Creator</h3><strong class="tier-price">$1,000–$3,000</strong><p>Ryzen 5 / 7 / 9 · Up to RTX 5080 · 32–64 GB DDR5</p><a class="button preset" data-preset="2" href="builder.html?tier=2">Customize</a></article></div></div></section>
 <section id="about"><div class="container"><div class="eyebrow">The problem we solve</div><h2>Custom PCs shouldn't have to be complicated.</h2><p class="sub">Customers often want the benefits of custom performance, but building a PC can mean hours of research and difficult decisions. Nexus PC Works is designed to remove those obstacles.</p><div class="grid"><article class="card"><div class="number">01 / Compatibility</div><h3>Parts that work together</h3><p>We review processors, graphics cards, power supplies, cooling, cases and other components as a complete system.</p></article><article class="card"><div class="number">02 / Research</div><h3>Less time comparing parts</h3><p>Customers tell us what they need, and we recommend suitable options for their budget and workload.</p></article><article class="card"><div class="number">03 / Assembly</div><h3>Fewer setup headaches</h3><p>We handle physical assembly, Windows and driver installation, initial testing and getting started.</p></article></div></div></section>
 <section class="dark" id="services"><div class="container"><div class="eyebrow">How it works</div><h2>From idea to first boot.</h2><p class="sub">You choose how involved you want to be—from a trusted parts list to a fully assembled and tested computer.</p><div class="steps"><div class="step"><strong>01 · Consult</strong><p>Discuss your budget, goals and required software.</p></div><div class="step"><strong>02 · Recommend</strong><p>Select compatible parts tailored to your needs.</p></div><div class="step"><strong>03 · Build</strong><p>Assemble hardware, route cables and check cooling.</p></div><div class="step"><strong>04 · Set Up</strong><p>Install Windows 11, drivers and updates.</p></div><div class="step"><strong>05 · Test & Support</strong><p>Verify major components and help you get started.</p></div></div></div></section>
@@ -245,34 +312,87 @@ details{background:var(--panel);border:1px solid var(--line);border-radius:10px;
   if(running)allowPlay(videos[0]);else videos[0].pause();
   displayInfo();
   window.addEventListener("nexus:boot-complete",()=>{allowPlay(videos[layer]);preloadNext()});
-  // Scroll-linked real photographs, not an animation.
+  // Reversible photographic cutouts; the last two stages reveal the actual unaltered photographs.
   const scene=document.querySelector('#assembly'),sticky=scene.querySelector('.assembly-inner'),nav=document.querySelector('.nav'),range=document.querySelector('#nv-progress'),pct=document.querySelector('#nv-pct'),stageLabel=document.querySelector('#nv-stage-label'),stageName=document.querySelector('#nv-stage-name'),status=document.querySelector('#assembly-status'),stageBtns=[...scene.querySelectorAll('[data-stage]')];
-  const stages=[
-    {at:0,label:'Empty case',detail:'A real Phanteks NV9 starts with its panoramic glass and dual-chamber chassis.'},
-    {at:.2,label:'Remove the panels',detail:'With the glass removed, the motherboard tray, radiator mounts and floor are accessible.'},
-    {at:.4,label:'Rear chamber',detail:'Behind the motherboard, the second chamber provides space for power and cable management.'},
-    {at:.6,label:'Upper-rear power supply',detail:'The actual power supply is installed in the upper rear chamber, behind the motherboard tray. The front and bottom stay clear for airflow.'},
-    {at:.8,label:'Install the hardware',detail:'The motherboard, graphics card, radiator, reservoir and custom liquid-cooling loop are fitted into the open chassis.'},
-    {at:1,label:'Finished PC',detail:'The fully assembled NV9 with components and panoramic glass in place.'}
+  const assemblyStages=[
+    {at:0,label:'Exploded view',button:'Exploded',detail:'The real chassis, motherboard, graphics card, cooling loop, fans and rear PSU are separated for inspection.'},
+    {at:.2,label:'Chassis & airflow',button:'Chassis',detail:'The actual chassis and photographed fan assemblies come together to establish the cooling foundation.'},
+    {at:.4,label:'Upper-rear power supply',button:'Rear PSU',detail:'The photographed PSU slides into its upper-rear chamber, behind the motherboard tray — never in the front or bottom.'},
+    {at:.6,label:'Compute platform',button:'Platform',detail:'The photographed motherboard and graphics card move into the front chamber.'},
+    {at:.8,label:'Cooling & hardware',button:'Cooling',detail:'The liquid-cooling assembly joins the platform, revealing the actual open-side build.'},
+    {at:1,label:'Finished PC',button:'Complete',detail:'The original finished NV9 photograph, with all hardware and panoramic glass in place.'}
   ];
-  const photo=document.getElementById('nv9-view');
-  let currentFrame=-1;
-  const files=stages.map((_,i)=>'assets/nv9-photo-'+i+'.webp');
-  function drawFrame(p){
-    const idx=Math.round(p*(stages.length-1));
-    if(idx===currentFrame)return;
-    currentFrame=idx;photo.src=files[idx];photo.alt=stages[idx].detail;photo.dataset.frame=String(idx);
-  }
-  if('IntersectionObserver' in window){new IntersectionObserver(([e],ob)=>{if(e.isIntersecting){files.forEach(src=>{const im=new Image();im.src=src});ob.disconnect()}},{rootMargin:'600px'}).observe(scene)}
-  let queued=false, progress=0;
-  let manual=reduced.matches?1:0;
+  const photoStages=[
+    {at:0,label:'Empty case',button:'Empty',detail:'A real Phanteks NV9 starts with its panoramic glass and dual-chamber chassis.'},
+    {at:.2,label:'Remove the panels',button:'Open',detail:'With the glass removed, the motherboard tray, radiator mounts and floor are accessible.'},
+    {at:.4,label:'Rear chamber',button:'Rear',detail:'Behind the motherboard, the second chamber provides space for power and cable management.'},
+    {at:.6,label:'Upper-rear power supply',button:'PSU',detail:'The actual power supply is installed in the upper rear chamber, behind the motherboard tray.'},
+    {at:.8,label:'Install the hardware',button:'Hardware',detail:'The motherboard, graphics card, radiator, reservoir and custom liquid-cooling loop are fitted into the open chassis.'},
+    {at:1,label:'Finished PC',button:'Complete',detail:'The fully assembled NV9 with components and panoramic glass in place.'}
+  ];
+  const photo=document.getElementById('nv9-view'),graphic=document.getElementById('nv-exploded-photo'),originalToggle=document.getElementById('nv-original-toggle'),modeLabel=document.getElementById('nv-mode-label');
+  const ids=['main-photo','world','backfans','floor','board','cool','graphics','psu-separated','exploded-labels','rear-scene','rear-psu','psu-highlight','assembled-open','assembled-complete','visual-tag'];
+  const el=Object.fromEntries(ids.map(k=>[k,document.getElementById('nv-'+k)]));
+  const files=photoStages.map((_,i)=>'assets/nv9-photo-'+i+'.webp');
+  let photosOnly=reduced.matches,currentFrame=-1,queued=false,progress=0,rendered=0,renderQueued=false,manual=reduced.matches?1:0;
   function clamp(v){return Math.max(0,Math.min(1,v))}
+  function ease(p,a,b){const t=clamp((p-a)/(b-a));return t*t*(3-2*t)}
+  function slide(k,x,y,p,a,b){const q=1-ease(p,a,b);el[k].setAttribute('transform','translate('+Math.round(x*q)+' '+Math.round(y*q)+')')}
+  // Settle cutouts onto the perspective of the empty-chassis photograph.
+  function fit(k,x,y,p,a,b,m){
+    const t=ease(p,a,b),from=[1,0,0,1,x,y],v=from.map((n,i)=>(n+(m[i]-n)*t).toFixed(3));
+    if(t===0)el[k].setAttribute('transform','translate('+x+' '+y+')');
+    else el[k].setAttribute('transform','matrix('+v.join(' ')+')');
+  }
+  function alpha(k,v){el[k].setAttribute('opacity',clamp(v).toFixed(3))}
+  function drawExploded(p){
+    const zoom=ease(p,.09,.76);
+    el.world.setAttribute('transform','translate('+(265-53*zoom).toFixed(2)+' '+(105-12*zoom).toFixed(2)+') scale('+(.8+.065*zoom).toFixed(4)+')');
+    fit('backfans',-160,140,p,.045,.20,[.86,0,0,.90,30,20]);
+    fit('floor',-630,160,p,.055,.20,[.83,.22,-.38,.39,264,262]);
+    fit('board',-650,-95,p,.45,.58,[.73,.115,0,1,136,-40]);
+    fit('graphics',-620,55,p,.54,.65,[.83,.17,0,.90,84,-5]);
+    fit('cool',380,165,p,.64,.76,[.78,.08,0,.88,85,32]);
+    slide('rear-psu',195,-115,p,.29,.397);
+    alpha('psu-separated',1-ease(p,.24,.32));
+    alpha('exploded-labels',1-ease(p,.035,.16));
+    const rearIn=ease(p,.23,.29),rearOut=1-ease(p,.43,.52),rear=rearIn*rearOut;
+    alpha('rear-scene',rear);alpha('psu-highlight',.25+.75*ease(p,.30,.40));
+    const open=ease(p,.765,.798),closed=ease(p,.90,.995);
+    alpha('assembled-open',open);alpha('assembled-complete',closed);
+    alpha('main-photo',1-open);
+    alpha('visual-tag',(1-open)*(1-rear));
+    scene.dataset.rendered=p.toFixed(3);
+  }
+  function drawFrame(p){
+    const idx=Math.round(p*5);
+    photo.dataset.frame=String(idx);
+    if(idx!==currentFrame){currentFrame=idx;photo.src=files[idx];photo.alt=photoStages[idx].detail;}
+    if(photosOnly){rendered=p;scene.dataset.rendered=p.toFixed(3);return;}
+    if(!renderQueued){renderQueued=true;requestAnimationFrame(animate)}
+  }
+  function animate(){
+    const delta=progress-rendered;
+    rendered=Math.abs(delta)<.001?progress:rendered+delta*.19;
+    drawExploded(rendered);
+    if(rendered!==progress)requestAnimationFrame(animate);
+    else renderQueued=false;
+  }
+  function mode(){
+    graphic.toggleAttribute('hidden',photosOnly);photo.hidden=!photosOnly;
+    originalToggle.setAttribute('aria-pressed',String(photosOnly));originalToggle.textContent=photosOnly?'Animated view':'Original photos';
+    modeLabel.textContent=photosOnly?'Phanteks NV9 · original photographs':'Phanteks NV9 · photographic assembly';
+    (photosOnly?photoStages:assemblyStages).forEach((s,i)=>stageBtns[i].textContent=s.button);
+    if(!photosOnly){rendered=progress;drawExploded(progress)}
+    paint(progress);
+  }
+  originalToggle.addEventListener('click',()=>{photosOnly=!photosOnly;mode()});
+  if('IntersectionObserver' in window){new IntersectionObserver(([e],ob)=>{if(e.isIntersecting){files.forEach(src=>{const im=new Image();im.src=src});ob.disconnect()}},{rootMargin:'600px'}).observe(scene)}
   function paint(p){
-    progress=clamp(p);
-    drawFrame(progress);
-    const i=Math.round(progress*(stages.length-1));
-    stageLabel.textContent='0'+(i+1)+' / 06';stageName.textContent=stages[i].label;status.textContent=stages[i].detail;
-    pct.textContent=Math.round(progress*100)+'%';range.value=Math.round(progress*100);range.setAttribute('aria-valuetext',Math.round(progress*100)+'% — '+stages[i].label);
+    progress=clamp(p);drawFrame(progress);
+    const i=Math.round(progress*5),stage=(photosOnly?photoStages:assemblyStages)[i];
+    stageLabel.textContent='0'+(i+1)+' / 06';stageName.textContent=stage.label;status.textContent=stage.detail;
+    pct.textContent=Math.round(progress*100)+'%';range.value=Math.round(progress*100);range.setAttribute('aria-valuetext',Math.round(progress*100)+'% — '+stage.label);
     stageBtns.forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)));
     scene.dataset.progress=progress.toFixed(3);
   }
@@ -290,10 +410,10 @@ details{background:var(--panel);border:1px solid var(--line);border-radius:10px;
     paint(p);
   }
   range.addEventListener('input',()=>setProgress(+range.value/100));
-  stageBtns.forEach((b,i)=>b.addEventListener('click',()=>setProgress(stages[i].at)));
+  stageBtns.forEach((b,i)=>b.addEventListener('click',()=>setProgress(assemblyStages[i].at)));
   addEventListener('scroll',()=>{if(!queued){queued=true;requestAnimationFrame(scrollProgress)}},{passive:true});
   addEventListener('resize',()=>{measure();scrollProgress()});
-  reduced.addEventListener('change',()=>{manual=1;measure();scrollProgress()});
-  measure();scrollProgress();
+  reduced.addEventListener('change',()=>{manual=1;photosOnly=reduced.matches;mode();measure();scrollProgress()});
+  mode();measure();scrollProgress();
 })();
 </script></body></html>
